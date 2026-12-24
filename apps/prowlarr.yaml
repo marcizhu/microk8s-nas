@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://media-servarr.shw.al/charts
     chart: prowlarr
-    targetRevision: 0.31.x
+    targetRevision: 0.34.x
     helm:
       values: |
         secrets: []
